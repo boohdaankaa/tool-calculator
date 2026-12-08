@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Toolkit: калькулятор вибору інструментів</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <span>Безкоштовний підбір</span>
+    <span>Тепло в кожній деталі</span>
+    <span>Версія 1.0</span>
+  </div>
+
+  <main>
+    <section class="hero">
+      <h1 class="logo">TOOLKIT</h1>
+
+      <div class="hero-grid">
+        <div class="intro">
+          <p class="eyebrow">Для вдумливого вибору</p>
+          <h2>Інструменти без зайвого шуму</h2>
+          <p class="lead">Вкажіть бюджет, мету й нішу, а ми зберемо набір, який справді вам підходить.</p>
+        </div>
+
+        <div class="panel">
+          <label>Бюджет на місяць ($)
+            <input type="number" id="budget" value="10" min="0" />
+          </label>
+
+          <label>Мета
+            <select id="goal">
+              <option>Продуктивність</option>
+              <option>Дизайн</option>
+              <option>Маркетинг</option>
+              <option>Навчання</option>
+            </select>
+          </label>
+
+          <label>Ніша
+            <select id="niche">
+              <option>Студент</option>
+              <option>Фрілансер</option>
+              <option>Малий бізнес</option>
+            </select>
+          </label>
+
+          <label>Тип інструментів
+            <select id="type">
+              <option value="any">Будь-які</option>
+              <option value="free">Тільки безкоштовні</option>
+              <option value="paid">Тільки платні</option>
+            </select>
+          </label>
+
+          <button id="btn">Підібрати набір</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-wrap">
+      <div id="result"></div>
+    </section>
+
+    <section class="band">
+      <div class="band-item"><span>01</span><b>Бюджет</b><p>Набір ніколи не перевищить вашу суму.</p></div>
+      <div class="band-item"><span>02</span><b>Мета</b><p>Беремо лише те, що веде до вашої цілі.</p></div>
+      <div class="band-item"><span>03</span><b>Ніша</b><p>Враховуємо, хто ви і як працюєте.</p></div>
+    </section>
+
+    <section class="palette">
+      <div class="swatches">
+        <i style="background:#D9CFC0"></i>
+        <i style="background:#B8A58F"></i>
+        <i style="background:#8B7B6A"></i>
+        <i style="background:#5A4636"></i>
+        <i style="background:#2B2420"></i>
+        <i style="background:#151311"></i>
+      </div>
+      <p class="words">Простота · Природність · Гармонія · Якість · Баланс</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
